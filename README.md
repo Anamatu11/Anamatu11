@@ -2,10 +2,8 @@
   <img src="./banner.svg" alt="Ana María Tulande Chantre · IA · Desarrollo de Software · Ciberseguridad" width="100%" />
 </p>
 
-<h3 align="center"><i>“La investigación como motor de transformación social.”</i> ✨</h3>
-
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=19&duration=3200&pause=1100&color=E2B77E&center=true&vCenter=true&width=640&lines=Tecnolog%C3%ADa+con+impacto+social+%F0%9F%8C%8E;Inteligencia+Artificial+%F0%9F%A7%A0;Desarrollo+de+Software+%F0%9F%92%BB;Ciberseguridad+%F0%9F%9B%A1%EF%B8%8F" alt="Texto animado" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=2800&pause=900&color=E2B77E&center=true&vCenter=true&width=640&lines=Tecnolog%C3%ADa+con+impacto+social+%F0%9F%8C%8E;Inteligencia+Artificial+%F0%9F%A7%A0;Desarrollo+de+Software+%F0%9F%92%BB;Ciberseguridad+%F0%9F%9B%A1%EF%B8%8F" alt="Texto animado" />
 </p>
 
 <br>
