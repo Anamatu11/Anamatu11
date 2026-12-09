@@ -2,82 +2,39 @@
   <img src="./banner.svg" alt="Ana María Tulande Chantre · IA · Desarrollo de Software · Ciberseguridad" width="100%" />
 </p>
 
-<br>
-
-## 👩‍💻 Sobre mí
-
-Estudiante de último semestre de **Ingeniería de Sistemas** y **Técnica en Diseño e Integración Multimedia**, con enfoque en **desarrollo de software**, **Inteligencia Artificial** y **Ciberseguridad**.
-
-He participado en proyectos de investigación, desarrollo tecnológico, hackathons y semilleros, fortaleciendo habilidades técnicas y de innovación.
-
-Me motiva transformar ideas en soluciones tecnológicas innovadoras, funcionales y con impacto.
-
-<br>
-
-## 🚀 Proyectos
-
-| Proyecto | ¿Qué es? | Tecnologías |
-|---|---|---|
-| 📊 **Stock vs. Ventas BlessCard** | Plataforma web **en producción** de inventario, ventas y analítica | Vue 3 · PHP · MySQL |
-| 🧠 **AXIS** | App móvil para monitorear en tiempo real a personas con demencia | Flutter · Firebase |
-| 🗂️ **SysTechPro** | Sistema de gestión de inventario tecnológico institucional | Java · MySQL |
-| 🌌 [**exoplanetas**](https://github.com/Anamatu11/exoplanetas) | Detección de exoplanetas con IA, NASA Space Apps 2025 | TypeScript |
-| 🦴 [**Bone-Fracture-Detection**](https://github.com/Anamatu11/Bone-Fracture-Detection-2025) | Detección de fracturas óseas en radiografías con IA | Python |
-| 📱 [**Luma**](https://github.com/Anamatu11/Luma) | Aplicación móvil para Android | Kotlin |
-| ♛ [**N-reinas**](https://github.com/Anamatu11/N-reinas) | Visualización del problema de las N reinas | HTML |
-
-<br>
-
-## 🏆 Logros
-
-| | |
-|:-:|---|
-| 🎖️ | **Mejor Estudiante Investigador**, Orden del Mérito Académico FUP 2026 |
-| 🥇 | **Equipo ganador (top 4)**, Aleph Hackathon 2026, Buenos Aires |
-| 🥈 | **Segundo lugar**, Hackathon Talento Tech Cauca–Nariño 2025 |
-| 🚀 | **Finalista**, IA Hackathon Funnelchat 2026 |
-| 🌌 | Participante, **NASA Space Apps Challenge 2025** |
-| 🇲🇽 | **Intercambio académico** en Zacatecas, México (2024) |
-
-<br>
-
-## 📄 Publicaciones
-
-| Artículo | Estado |
-|---|---|
-| Requisitos no funcionales y arquitecturas para sistemas de IA | ✅ Presentado en 11JIHC'25 |
-| Marco MERD para evaluar el riesgo de desorientación en demencia | 🔍 En revisión, Revista UIS Ingenierías |
-| Pruebas de penetración en aplicaciones web: mapeo sistemático | 📨 Enviado, Revista TecnoLógicas |
-
-<br>
-
-## 🛠️ Tecnologías
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,kotlin,dart,flutter,ts,js,html,css,php,vue,angular,spring,mysql,firebase,aws,linux,git,github&theme=dark&perline=10" />
-</p>
-
-<br>
-
-## 📈 Actividad en GitHub
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Anamatu11&show_icons=true&hide_border=true&border_radius=14&bg_color=142E42&title_color=E2B77E&icon_color=6FD3EE&text_color=FFF1DC&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Anamatu11&layout=compact&hide_border=true&border_radius=14&bg_color=142E42&title_color=E2B77E&text_color=FFF1DC" />
+  <img src="./assets/sobre-mi.svg" alt="Sobre mí: Estudiante de último semestre de Ingeniería de Sistemas y Técnica en Diseño e Integración Multimedia, con enfoque en desarrollo de software, Inteligencia Artificial y Ciberseguridad." width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Anamatu11&hide_border=true&border_radius=14&background=142E42&ring=E2B77E&fire=6FD3EE&currStreakNum=FFF1DC&sideNums=FFF1DC&currStreakLabel=E2B77E&sideLabels=6FD3EE&dates=8FB3C6&stroke=3E6B82" />
-</p>
-
-<br>
-
-## 🤝 Contacto
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/ana-maria-tulande-chantre-977349390"><img src="https://img.shields.io/badge/Conectemos_en_LinkedIn-142E42?style=for-the-badge&logo=linkedin&logoColor=6FD3EE" /></a>
+  <img src="./assets/titulo-proyectos.svg" alt="Proyectos" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Anamatu11&color=3E6B82&style=flat-square&label=Visitas" />
+  <a href="https://github.com/Anamatu11/HACKATHON-HSLV-2026"><img src="./assets/proyecto-1.svg" alt="Asistente IA Hospitalaria" width="24%" /></a>
+  <a href="https://github.com/Anamatu11/Luma"><img src="./assets/proyecto-2.svg" alt="LUMA" width="24%" /></a>
+  <img src="./assets/proyecto-3.svg" alt="Stock vs. Ventas BlessCard" width="24%" />
+  <img src="./assets/proyecto-4.svg" alt="AXIS" width="24%" />
+</p>
+<p align="center">
+  <a href="https://github.com/Anamatu11/exoplanetas"><img src="./assets/proyecto-5.svg" alt="COSTITIC Explorers" width="24%" /></a>
+  <a href="https://github.com/Anamatu11/Bone-Fracture-Detection-2025"><img src="./assets/proyecto-6.svg" alt="Bone Fracture Detection" width="24%" /></a>
+  <img src="./assets/proyecto-7.svg" alt="SysTechPro" width="24%" />
+  <a href="https://github.com/Anamatu11/N-reinas"><img src="./assets/proyecto-8.svg" alt="N-Reinas" width="24%" /></a>
+</p>
+
+<p align="center">
+  <img src="./assets/tecnologias.svg" alt="Tecnologías: Python, Java, Kotlin, Dart, Flutter, TypeScript, JavaScript, HTML, CSS, React, Vue.js, PHP, FastAPI, TensorFlow, MySQL, PostgreSQL, Firebase, Docker, Git, GitHub, Linux, Android Studio" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/logros.svg" alt="Logros" width="100%" />
+</p>
+
+<p align="center">
+  <img src="./assets/publicaciones.svg" alt="Publicaciones" width="100%" />
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/ana-maria-tulande-chantre-977349390"><img src="./assets/contacto.svg" alt="Conectemos en LinkedIn" width="100%" /></a>
 </p>
