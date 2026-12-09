@@ -19,7 +19,7 @@
 <p align="center">
   <a href="https://github.com/Anamatu11/exoplanetas"><img src="./proyecto-5.svg" alt="COSTITIC Explorers" width="24%" /></a>
   <a href="https://github.com/Anamatu11/Bone-Fracture-Detection-2025"><img src="./proyecto-6.svg" alt="Bone Fracture Detection" width="24%" /></a>
-  <img src="./proyecto-7.svg" alt="SysTechPro" width="24%" />
+  <a href="https://github.com/YefryAstaiza/systechpro"><img src="./proyecto-7.svg" alt="SysTechPro" width="24%" /></a>
   <a href="https://github.com/YefryAstaiza/Hackathon30x"><img src="./proyecto-8.svg" alt="Belo Claro" width="24%" /></a>
 </p>
 
